@@ -1,4 +1,3 @@
-## Versions
 * 0.2.0
   * Changed the rendered view from a WinForms.WebBrowser to the [HTMLRenderer][6].HtmlPanel
   * Fixed an issue of the toolbar icon not toggling correctly via 'x' and multiple docked panels
