@@ -1,3 +1,4 @@
+# MarkdownViewerPlusPlus
 A Notepad++ Plugin to view a Markdown file rendered on-the-fly
 
 ## Features
