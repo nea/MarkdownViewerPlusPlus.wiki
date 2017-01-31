@@ -1,3 +1,5 @@
+* 0.2.2
+  * Changed *GetText* method to support growing text lengths (lead to crashes)
 * 0.2.1
   * Updated CommonMark to version 0.15
 * 0.2.0
