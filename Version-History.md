@@ -1,3 +1,5 @@
+* 0.3.1
+  * Added an "About" dialog
 * 0.3.0
   * Added an option to synchronize vertical scrolling from the editor to the viewer (based on the scrolled ratio, not content)
 * 0.2.2
