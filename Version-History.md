@@ -1,3 +1,6 @@
+* 0.4.0
+  * Changed to NuGet dependencies merged via ILMerge
+  * Added support for rendering SVG images
 * 0.3.1
   * Added an "About" dialog
 * 0.3.0
