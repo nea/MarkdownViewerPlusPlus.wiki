@@ -1,3 +1,5 @@
+* 0.4.1
+  * Fixed an issue of double header/footer in the HTML export
 * 0.4.0
   * Changed to NuGet dependencies merged via ILMerge
   * Added support for rendering SVG images
