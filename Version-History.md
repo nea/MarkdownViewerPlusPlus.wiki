@@ -1,3 +1,5 @@
+* 0.4.2
+  * Fixed missing the last character from the editor text (thanks to dail8859)
 * 0.4.1
   * Fixed an issue of double header/footer in the HTML export
 * 0.4.0
