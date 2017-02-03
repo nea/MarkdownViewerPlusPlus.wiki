@@ -1,3 +1,6 @@
+* 0.4.3
+  * Optimized viewer refresh calls in connection with Notepad++/Scintilla notifications (thanks to dail8859)
+  * Changed the dependencies of PDFSharp and HTMLRenderer to pre-releases for better page-break support in PDF files
 * 0.4.2
   * Fixed missing the last character from the editor text (thanks to dail8859)
 * 0.4.1
