@@ -1,3 +1,5 @@
+* 0.4.4
+  * Update renderer scrolling when caret causes a scroll event (thanks to dail8859)
 * 0.4.3
   * Optimized viewer refresh calls in connection with Notepad++/Scintilla notifications (thanks to dail8859)
   * Changed the dependencies of PDFSharp and HTMLRenderer to pre-releases for better page-break support in PDF files
