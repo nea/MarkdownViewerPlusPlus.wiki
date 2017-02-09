@@ -1,3 +1,5 @@
+* 0.4.5
+  * Fixed handling rendering Markdown in either editor view (thanks to dail8859)
 * 0.4.4
   * Update renderer scrolling when caret causes a scroll event (thanks to dail8859)
 * 0.4.3
