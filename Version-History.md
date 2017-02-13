@@ -1,3 +1,5 @@
+* 0.5.0
+  * Added an options dialog for file extensions, HTML CSS and PDF attributes
 * 0.4.5
   * Fixed handling rendering Markdown in either editor view (thanks to dail8859)
 * 0.4.4
