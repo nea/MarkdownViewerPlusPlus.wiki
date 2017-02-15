@@ -6,9 +6,7 @@ A Notepad++ Plugin to view a Markdown file rendered on-the-fly
 * CommonMark compliant (0.27)
 * Synchronized scrolling
 * Custom CSS integration
-* Basic HTML Export
-* Basic PDF Export
-* Unicode Notepad++ 32-bit plugin
+* HTML and PDF Export
 
 For a full version history go [here][1].
 
