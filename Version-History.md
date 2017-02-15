@@ -1,3 +1,5 @@
+* 0.5.1
+  * Fixed a bug always returning false while checking file extensions #14
 * 0.5.0
   * Added an options dialog for file extensions, HTML CSS and PDF attributes
 * 0.4.5
