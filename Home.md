@@ -3,10 +3,11 @@ A Notepad++ Plugin to view a Markdown file rendered on-the-fly
 
 ## Features
 * Dockable panel (toggle) with a rendered HTML of the currently selected file/tab
-* CommonMark compliant (0.27)
+* CommonMark compliant ([0.27][4])
 * Synchronized scrolling
 * Custom CSS integration
 * HTML and PDF Export
+* Notepad++ Unicode Plugin
 
 For a full version history go [here][1].
 
