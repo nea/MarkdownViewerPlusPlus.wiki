@@ -1,3 +1,5 @@
+* 0.6.1
+  * Fixed saving custom CSS to ini
 * 0.6.0
   * Updated the Notepad++ PluginPack.net for better x64 support and first x64 release
   * Extended the documentation by a description about the included Options
