@@ -1,3 +1,6 @@
+* 0.6.2
+  * Fixed an issue updating the scroll information in an invisible window
+  * Updated CommonMark.NET to version 0.15.1
 * 0.6.1
   * Fixed saving custom CSS to ini
 * 0.6.0
