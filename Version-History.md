@@ -1,3 +1,9 @@
+* 0.7.0
+  * Added a menu action to send content as HTML/Text E-mail (requires *Outlook*)
+  * Added a menu action to print the rendered content directly
+  * Added margins configuration for PDF exports
+  * Added a menu action to copy the rendered content to the clipboard
+  * Added options to open an exported PDF/HTML after the action completed
 * 0.6.2
   * Fixed an issue updating the scroll information in an invisible window
   * Updated CommonMark.NET to version 0.15.1
