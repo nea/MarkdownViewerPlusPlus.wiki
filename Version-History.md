@@ -1,3 +1,5 @@
+* 0.7.1
+  * Added handling of local image files
 * 0.7.0
   * Added a menu action to send content as HTML/Text E-mail (requires *Outlook*)
   * Added a menu action to print the rendered content directly
