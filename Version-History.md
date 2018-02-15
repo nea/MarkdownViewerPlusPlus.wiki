@@ -1,5 +1,5 @@
 * 0.8.0
-  * Changed CommonMark converter to Markdig
+  * Changed CommonMark.net converter to Markdig
   * Updated PDFSharp and HTMLRenderer accordingly
 * 0.7.1
   * Added handling of local image files
