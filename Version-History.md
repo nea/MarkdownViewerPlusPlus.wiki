@@ -1,3 +1,7 @@
+* 0.8.2
+  * Merged a lot of bugfixes and improvements, thanks to [monoblaine](https://github.com/monoblaine)
+  * Updated Markdig to v0.15.0, PDFSharp to v1.50.4845-RC2a and HTMLRenderer accordingly
+  * Added a shortcut to _Options_ and _About_ to MarkdownViewerPanel
 * 0.8.1
   * Fixed a bug cutting off text after 10000 characters (#60)
   * Changed parsing of custom CSS to recognize @import statements and have them lead (#35)
